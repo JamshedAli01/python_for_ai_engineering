@@ -24,6 +24,8 @@ The current structure is:
 
 ```text
 python_for_ai_engineering/
+├── .gitignore
+├── LICENSE
 ├── README.md
 └── basics/
     ├── data_types.py
