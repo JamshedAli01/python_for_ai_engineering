@@ -19,25 +19,29 @@ The current examples cover Python fundamentals:
 
 ## 🗂️ How the repository is organized
 
-Examples are grouped by topic so they’re easy to find as the collection grows.
-The current structure is:
+Examples are grouped by topic. Each practice task has its own folder under
+`tasks/`, with one Python file per exercise and a comment describing the
+question. Here’s a shortened view of the current layout:
 
 ```text
 python_for_ai_engineering/
-├── .gitignore
-├── LICENSE
-├── README.md
-└── basics/
-    ├── data_types.py
-    ├── first_program.py
-    ├── keywords_identifiers.py
-    ├── literals.py
-    ├── user_input.py
-    └── variables.py
+├── basics/
+│   ├── first_program.py
+│   ├── data_types.py
+│   └── ...
+├── tasks/
+│   └── task1/
+│       ├── 01_string_formatting.py
+│       ├── 02_celsius_to_fahrenheit.py
+│       ├── ...
+│       └── 10_milk_glasses.py
 ```
 
-As I learn more, I plan to add topic folders for lists, object-oriented
-programming (OOP), and other Python concepts.
+## ✅ Tasks completed
+
+I’ll use this list to track completed practice tasks:
+
+- [x] **Task 1 — Python basics** — [10 exercises](tasks/task1/)
 
 ## 🚀 Running an example
 
@@ -48,11 +52,16 @@ python basics/first_program.py
 ```
 
 You can run any of the other `.py` files in the `basics` folder the same way.
+Each exercise is in its own file. For example, run the first one with:
+
+```bash
+python tasks/task1/01_string_formatting.py
+```
 
 ## 🗺️ Learning roadmap
 
-This is a work in progress. I’ll add topic folders and examples as I learn,
-then build toward the Python tools and concepts used in AI engineering.
+This is a work in progress. I’ll keep building on these Python fundamentals
+and work toward the tools and concepts used in AI engineering.
 
 ## 🌱 Why this repository exists
 
