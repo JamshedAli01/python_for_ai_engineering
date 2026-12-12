@@ -1,21 +1,18 @@
 # Python for AI Engineering 🤖
 
-This repository is my personal learning space for building a foundation in
-Python and, over time, preparing for work in AI engineering. The examples are
-designed to be beginner-friendly and may also help as a secondary resource for
-anyone learning Python. They are a practical reference that I can revisit and
-expand in the future.
+A structured journey through Python, evolving from core fundamentals to
+practical AI engineering concepts, with hands-on examples and runnable projects.
 
-## 📚 What’s here
+This repository is a personal learning workspace for developing strong
+Python skills and preparing for real-world AI engineering. It is designed to
+grow incrementally, turning new concepts into organized, practical, and
+reusable knowledge.
 
-The current examples cover Python fundamentals:
+## 📚 About this repository
 
-- 👋 A first program and basic output
-- 🧱 Built-in data types
-- 📦 Variables and assignments
-- 🏷️ Python keywords and identifier naming rules
-- ⌨️ User input and type conversion
-- 🔢 Numeric, string, Boolean, and `None` literals
+The repository is maintained as a long-term learning and practice environment.
+Each topic is kept in a focused area, making the material easy to explore,
+expand, and revisit as the learning journey continues.
 
 ## 🗂️ How the repository is organized
 
@@ -25,16 +22,15 @@ question. Here’s a shortened view of the current layout:
 
 ```text
 python_for_ai_engineering/
-├── basics/
-│   ├── first_program.py
-│   ├── data_types.py
-│   └── ...
+├── 01-basics/
+├── 02-operators-conditions-loops/
 ├── tasks/
-│   └── task1/
-│       ├── 01_string_formatting.py
-│       ├── 02_celsius_to_fahrenheit.py
-│       ├── ...
-│       └── 10_milk_glasses.py
+│   ├── task1/
+│   │   └── 01_string_formatting.py
+│   └── task2/
+│       └── 01_salary_deductions.py
+├── LICENSE
+└── README.md
 ```
 
 ## ✅ Tasks completed
@@ -42,20 +38,27 @@ python_for_ai_engineering/
 I’ll use this list to track completed practice tasks:
 
 - [x] **Task 1 — Python basics** — [10 exercises](tasks/task1/)
+- [x] **Task 2 — Operators, conditions, and loops** — [16 exercises](tasks/task2/)
 
 ## 🚀 Running an example
 
 From the repository root, run a file with Python:
 
 ```bash
-python basics/first_program.py
+python 01-basics/first_program.py
 ```
 
-You can run any of the other `.py` files in the `basics` folder the same way.
+You can run other Python files from their respective folders in the same way.
 Each exercise is in its own file. For example, run the first one with:
 
 ```bash
 python tasks/task1/01_string_formatting.py
+```
+
+Task 2 exercises are run in the same way:
+
+```bash
+python tasks/task2/05_fibonacci_series.py
 ```
 
 ## 🗺️ Learning roadmap
